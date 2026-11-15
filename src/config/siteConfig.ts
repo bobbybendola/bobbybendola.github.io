@@ -67,8 +67,8 @@ export const siteConfig: SiteConfig = {
     { label: "Learning Everyday", href: "/#bio" },
     { label: "Experience", href: "/#experience" },
     { label: "Coursework", href: "/#coursework" },
-    { label: "Projects", href: "/projects" },
-    { label: "Hackathons", href: "/hackathons" },
+    { label: "Hardware/ASIC Design Projects", href: "/projects" },
+    { label: "Software Projects", href: "/software" },
     { label: "Get in Touch", href: "/#contact" },
   ],
 
@@ -233,8 +233,8 @@ export const siteConfig: SiteConfig = {
 
   projects: {
       
-    heading: "Projects and Builds",
-    intro: "Currently building with a FPGAs, and focusing on small-scale SIMD optimizations and CUDA programming.",
+    heading: "Hardware/ASIC Projects",
+    intro: "Projects around Embedded Systems, and designing systems under physical constrains. Currently building with a FPGAs and focusing on ASIC/RTL Design.",
     labsHeading: "Lab Notes",
     labs: [],
     featured: [
@@ -244,7 +244,7 @@ export const siteConfig: SiteConfig = {
        
         id: "TISA",
         title: "TISA: Tensor Instruction Set Architecture ",
-        caption: "Architected compute-engine RTL components for a programmable deep-learning accelerator, implementing parallel multiply-accumulate datapaths and control logic in SystemVerilog, verified through AMD Vivado simulation. CURRENTLY  in the works.",
+        caption: "Architected compute-engine RTL components for a programmable deep-learning accelerator, implementing parallel multiply-accumulate datapaths and control logic in SystemVerilog, verified through AMD Vivado simulation. Succesfully ported Pytorch model compeletely running on FPGA. Currently working on reducing memory movement latency, and including support for more activation functions.",
         images: [          
         ], 
         what: [],
@@ -436,9 +436,9 @@ export const siteConfig: SiteConfig = {
 
   },
 
-  hackathons: {
-    heading: "Hackathons",
-    intro: "Builds from hackathons. Devpost and Youtube linked!",
+  software: {
+    heading: "Software Projects",
+    intro: "Projects built with a software focus! Demos and GitHub links included!",
     labsHeading: "",
     labs: [],
     featured: [

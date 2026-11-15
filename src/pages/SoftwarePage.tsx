@@ -4,12 +4,12 @@ import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { Projects } from "@/components/sections/Projects";
 
-export function HackathonsPage() {
+export function SoftwarePage() {
   return (
     <div className="min-h-screen bg-bg text-text-primary">
       <Header />
       <main>
-        <Projects content={siteConfig.hackathons} />
+        <Projects content={siteConfig.software} />
       </main>
       <Footer social={siteConfig.social} copyrightLine={siteConfig.footer.copyrightLine} />
     </div>
