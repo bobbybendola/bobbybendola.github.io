@@ -47,6 +47,7 @@ import ring_road from "../assets/images/hacks/ring_road_market.jpg";
 import space_time from "../assets/images/hacks/space_time_cal_hacks.jpg"; 
 import lumines from "../assets/images/hacks/lumines.jpg"; 
 
+import TISA_arch from "../assets/images/TISA/FPGA_Architecture.png"; 
 
 /**
  * siteConfig.ts
@@ -245,13 +246,14 @@ export const siteConfig: SiteConfig = {
         id: "TISA",
         title: "TISA: Tensor Instruction Set Architecture ",
         caption: "Architected compute-engine RTL components for a programmable deep-learning accelerator, implementing parallel multiply-accumulate datapaths and control logic in SystemVerilog, verified through AMD Vivado simulation. Succesfully ported Pytorch model compeletely running on FPGA. Currently working on reducing memory movement latency, and including support for more activation functions.",
-        images: [          
+        images: [           {src:  TISA_arch , alt: "FPGA_arch", aspectRatio: "16 / 9" }
         ], 
         what: [],
         how: [],
         links: [
           { label: "Report", href: "https://www.vrushanganand.com/assets/TISA.pdf" },
           { label: "GitHub", href: "https://github.com/vrushang1234/ml-ecosystem" },
+          {label: "Live LLM Model Demo", href : "https://lnkd.in/p/giCKEkTM"}
         ],
         teammates: [
           { name: "Vrushang Anand", href: "https://www.linkedin.com/in/vrushang-anand12/" },
