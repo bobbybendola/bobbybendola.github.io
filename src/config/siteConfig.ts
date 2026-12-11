@@ -33,12 +33,13 @@ import esc2 from "../assets/images/esc/esc_lifetank25_1.jpg";
 import escGroup from "../assets/images/esc/ESC_Group_Photo.jpg";
 import esc_logo from "../assets/images/esc/esc_logo.png"
 import escLIfeTankWin  from "../assets/images/esc/esc_lifetank25_3.jpg";
-import steven_esc_headshot from "../assets/images/esc/Steven_Kuzhipala_ESC.jpg";
+//import steven_esc_headshot from "../assets/images/esc/Steven_Kuzhipala_ESC.jpg";
 import engiTank from "../assets/images/esc/engitank_25.jpg";
 
 
-import riscv_1 from "../assets/images/RISC_V/Processor_IO.png";
-import riscv_2 from "../assets/images/RISC_V/Waveform_checks.png";
+import pipeline_schematic from "../assets/images/RISC_V/pipeline_schematic.png";
+import pipeline_utilization from "../assets/images/RISC_V/pipeline_utilization.png";
+import basys3_board from "../assets/images/RISC_V/basys3_add_overflow.jpg";
 
 import FRND_arch from "../assets/images/FRND/arch_diagram.png";
 import FRND_drone from "../assets/images/FRND/drone_picture.png";
@@ -263,6 +264,26 @@ export const siteConfig: SiteConfig = {
         ],
       }, 
 
+      //RISC-V
+      {
+        id: "RISC - V ",
+        title: "5-Stage Pipelined Processor",
+        caption: "Extended a single-cycle datapath into a 32-bit, five-stage pipelined processor (IF, ID, EX, MEM, WB) in Verilog, with pipeline registers, an EX-stage forwarding unit, and hazard detection that stalls on load-use and flushes IF/ID on taken branches and jumps. Verified in Vivado simulation, then synthesized for a Digilent Basys 3 (Artix-7) FPGA: 2,342 LUTs, 1,291 registers, 3 DSPs, ~0.17 W.",
+        images: [ {src: pipeline_schematic , alt: "Synthesized pipeline schematic" , aspectRatio: "16 / 9" } ,
+                  {src: pipeline_utilization , alt: "Pipeline FPGA resource utilization", aspectRatio: "16 / 9" } ,
+                  {src: basys3_board , alt: "ALU running on Basys 3 FPGA (signed add overflow)", aspectRatio: "4 / 3" }
+        ],
+        what: [],
+        how: [],
+        links: [
+          { label: "GitHub", href: "https://github.com/bobbybendola/Pipelined_RISC-V" },
+          { label: "Pipeline Source", href: "https://github.com/bobbybendola/Pipelined_RISC-V/tree/main/LAB_4" },
+          { label: "FPGA Synthesis", href: "https://github.com/bobbybendola/Pipelined_RISC-V/tree/main/LAB_5" }
+        ],
+        teammates: [
+        ],
+      }, 
+
       //CHEM E 
       {
         id: "chem-e-car",
@@ -282,23 +303,6 @@ export const siteConfig: SiteConfig = {
            { name: "Rajesh Ganji", href: "https://www.linkedin.com/in/rajesh--ganji/" }
         ],
       },
-      
-      //RISC-V
-      {
-        id: "RISC - V ",
-        title: "Single Cycle RISC-V Processor",
-        caption: "Implemented a complete single-cycle RISC-V processor in Verilog, integrating the register file, ALU, control unit, and instruction memory, and validated data movement and control signals through Vivado simulation.",
-        images: [ {src: riscv_1 , alt: "processor_IO" , aspectRatio: " 16 / 9" } ,
-                  {src: riscv_2  , alt: "Waveforms", aspectRatio: "16 / 9" } 
-        ], 
-        what: [],
-        how: [],
-        links: [
-          { label: "GitHub", href: "https://github.com/bobbybendola/RISC-V-Single-Cycle-Processor" }
-        ],
-        teammates: [
-        ],
-      }, 
 
       //SolarCar
       {
