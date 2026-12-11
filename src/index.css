@@ -4,22 +4,23 @@
 
 
 :root {
-  
-  --color-bg:  #2F3E46 ; /* #f5efe6 white cream, brown: #4a3428 */ 
-  --color-border: #c9a67d;
+  --color-bg: #EDF1F7;
+  --color-border: #D7DEE9;
 
-  --color-text-primary: #f5efe6;
-  --color-text-secondary: #f5efe6;
+  --color-text-primary: #1B2A4A;
+  --color-text-secondary: #5C6680;
 
-  --color-hero-bg: #546a76;
-  --color-hero-text: #f5efe6; 
-  --color-hero-text-secondary: #e8ddce;
+  --color-hero-bg: #3E5C8A;
+  --color-hero-text: #EDF1F7;
+  --color-hero-text-secondary: #E8DBB8;
 
-  --color-heading: #e8ddce;
-  --color-heading-muted: #8b5e3c;
+  --color-heading: #1B2A4A;
+  --color-heading-muted: #A8771C;
 
-  --color-accent: #e8ddce;
-  --color-accent-hover: #c9a67d;
+  --color-accent: #A8771C;
+  --color-accent-hover: #7E5810;
+
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 
 html {
@@ -30,6 +31,24 @@ body {
   background-color: var(--color-bg);
   color: var(--color-text-primary);
   font-family: var(--font-body);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Inline text links: brown underline that darkens on hover so they read as clickable. */
+.text-link {
+  color: var(--color-text-primary);
+  text-decoration: underline;
+  text-decoration-color: var(--color-accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+  transition: color 150ms, text-decoration-color 150ms;
+}
+
+.text-link:hover {
+  color: var(--color-accent-hover);
+  text-decoration-color: var(--color-accent-hover);
 }
 
 ::selection {

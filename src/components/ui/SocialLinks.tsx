@@ -18,7 +18,7 @@ export function SocialLinks({ links, className = "" }: SocialLinksProps) {
             target="_blank"
             rel="noreferrer noopener"
             aria-label={link.label}
-            className="text-text-primary transition-opacity hover:opacity-60"
+            className="text-text-primary transition-colors hover:text-[var(--color-accent)]"
           >
             <Icon name={link.icon} size={30}strokeWidth={1.75} />
           </a>

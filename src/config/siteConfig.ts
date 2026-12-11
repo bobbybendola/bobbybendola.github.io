@@ -1,5 +1,7 @@
 import type { SiteConfig } from "@/types/content";
 
+
+import main_page_header from  "../assets/images/steven-kuzhipala-main_page_header.jpg" ; 
 import corsaLogo from  "../assets/images/CORSA/corsa-lab-logo-short.png";
 import corsaTeam from  "../assets/images/CORSA/group_2026_jun.jpg"
 
@@ -81,8 +83,8 @@ export const siteConfig: SiteConfig = {
     subheading:
       "",
     floatingImage: {
-      src: steven_esc_headshot,
-      alt: "ESC Headshot ",
+      src: main_page_header,
+      alt: "Santa Ana career fair Headshot ",
       aspectRatio: "16 / 9",
     },
   },

@@ -5,10 +5,6 @@ interface HeroProps {
   content: HeroContent;
 }
 
-// Full-black section: a small floating image sits in open space above
-// left-aligned text anchored near the bottom. A faint blue "atmosphere"
-// glow sits right at the seam with the white section below — a subtle
-// detail from the source, not a generic gradient background.
 export function Hero({ content }: HeroProps) {
   return (
     <section className="on-dark relative overflow-hidden bg-hero-bg">

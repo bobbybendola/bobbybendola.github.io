@@ -64,7 +64,7 @@ function ProjectBlock({ project, compact = false }: { project: ProjectItem; comp
                     href={person.href.trim()}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-sm text-text-primary transition-opacity hover:opacity-60"
+                    className="text-link inline-flex items-center gap-1.5 text-sm"
                   >
                     <Icon name="Linkedin" size={14} strokeWidth={1.75} />
                     {person.name}
@@ -160,7 +160,7 @@ function ProjectBlock({ project, compact = false }: { project: ProjectItem; comp
               href={link.href}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-sm text-text-primary transition-opacity hover:opacity-60"
+              className="text-link text-sm font-medium"
             >
               {link.label}
             </a>
